@@ -34,21 +34,8 @@ ISC Kea DHCP គឺជាម៉ាស៊ីនមេ DHCP ជំនាន់ថ�
 
 រចនាសម្ព័ន្ធបណ្តាញ (Network Topology) សម្រាប់លំហាត់ Kea DHCPv4 ប្រើប្រាស់ Subnet `192.168.100.0/24`។ ម៉ាស៊ីន Server មាន Static IP `192.168.100.10` ហើយចែក Dynamic IP ចាប់ពី `.50` ដល់ `.150` ដល់ Client 1 និងផ្តល់ Fixed IP (`.200`) ដល់ Client 2 តាមរយៈ Host Reservation ក្នុងឯកសារ JSON។
 
-```mermaid
-flowchart TB
-    subgraph LAN["Broadcast Domain: DHCP-LAB-NET (192.168.100.0/24)"]
-        SRV["Ubuntu Kea DHCP Server<br/>ubuntu-dhcp-srv (kea-dhcp4-server)<br/>ens33: 192.168.100.10/24 | UDP 67"]
-        GW["Router / Default Gateway<br/>R1-Gateway (Simulated)<br/>eth0: 192.168.100.1/24"]
-        SW["Virtual LAN Switch<br/>LAN Segment: DHCP-LAB-NET"]
-        C1["Client 1 (Ubuntu Client)<br/>ubuntu-client01 (Dynamic DHCP)<br/>Pool: 192.168.100.50 - 192.168.100.150"]
-        C2["Client 2 (Reserved Host)<br/>client02-reserved (Fixed IP)<br/>MAC: 00:0c:29:ab:cd:ef -> 192.168.100.200/24"]
+<img width="975" height="556" alt="image" src="https://github.com/user-attachments/assets/e0c1262e-26d2-47a4-94bd-f9dff34576ac" />
 
-        SRV -- "ens33 (.10)" --- SW
-        GW -- "Gateway (.1)" --- SW
-        SW -- "Dynamic IP (DORA)" --- C1
-        SW -- "Reserved IP (.200)" --- C2
-    end
-```
 
 ### តារាងទី ១៖ តារាងអាសយដ្ឋាន IP របស់ឧបករណ៍ក្នុង Lab (IP Addressing Table)
 
