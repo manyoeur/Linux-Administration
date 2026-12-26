@@ -1,5 +1,5 @@
 
-# មគ្គុទ្ទេសក៍ពាក្យបញ្ជាមូលដ្ឋាន Linux Command Line (Basic Linux Command Line Reference Guide)
+# មគ្គុទ្ទេសក៍ពាក្យបញ្ជាមូលដ្ឋាន Linux Command Line
 
 > ឯកសារយោងពាក្យបញ្ជា Linux សំខាន់ៗដែលនិយមប្រើប្រាស់ញឹកញាប់សម្រាប់អ្នកគ្រប់គ្រងប្រព័ន្ធ (System Administrators) និងនិស្សិតលើ Ubuntu / Debian OS ដោយរៀបចំតាមលំដាប់ពីកម្រិតមូលដ្ឋាន ការគ្រប់គ្រង File & Directory រហូតដល់ Networking, Services និង Power Management។
 
