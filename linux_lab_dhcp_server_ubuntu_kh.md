@@ -1,4 +1,4 @@
-[linux_lab_dhcp_server_ubuntu_kh.md](https://github.com/user-attachments/files/36869136/linux_lab_dhcp_server_ubuntu_kh.md)
+
 # ការតំឡើង និងកំណត់រចនាសម្ព័ន្ធ DHCP Server នៅលើ Ubuntu OS
 
 > **Hands-On Lab:** Installing and Configuring ISC DHCP Server (`isc-dhcp-server`) on Ubuntu Server 22.04 / 24.04 LTS
