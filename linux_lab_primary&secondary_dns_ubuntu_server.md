@@ -36,22 +36,8 @@ BIND9 (Berkeley Internet Name Domain) គឺជាកម្មវិធី DNS S
 
 រចនាសម្ព័ន្ធ Primary & Secondary BIND9 DNS Server ប្រើប្រាស់ Subnet `192.168.100.0/24`។ Primary Server (`ns1`, `.20`) ផ្ទុកឯកសារ Zone ដើម ហើយធ្វើ Zone Transfer (AXFR តាម TCP Port 53) ទៅកាន់ Secondary Server (`ns2`, `.21`) ដោយស្វ័យប្រវត្តិ។
 
-```mermaid
-flowchart TB
-    subgraph LAN["Internal LAN Zone: lab.local (192.168.100.0/24)"]
-        NS1["Primary DNS Server (Master)<br/>ns1.lab.local: 192.168.100.20/24<br/>Zones: /etc/bind/zones/"]
-        NS2["Secondary DNS Server (Slave)<br/>ns2.lab.local: 192.168.100.21/24<br/>Cache: /var/cache/bind/"]
-        SW["Virtual LAN Switch<br/>LAN Segment: DNS-LAB-NET"]
-        CLI["Client PC (Ubuntu / Windows)<br/>client01.lab.local: 192.168.100.50/24<br/>DNS: .20 (Primary), .21 (Secondary)"]
-        SRV["Internal Target Hosts<br/>gw (.1) | www (.30) | portal -> www<br/>mail (.40) | MX 10"]
+<img width="975" height="574" alt="image" src="https://github.com/user-attachments/assets/32770e04-0868-4b88-9ee3-42050287c5bb" />
 
-        NS1 <-. "Zone Transfer (AXFR / NOTIFY • TCP 53)" .-> NS2
-        NS1 -- "ns1 (.20)" --- SW
-        NS2 -- "ns2 (.21)" --- SW
-        SW -- "DNS Query (Port 53)" --- CLI
-        SW -- "A / CNAME / MX / PTR" --- SRV
-    end
-```
 
 ### តារាងទី ១៖ តារាងអាសយដ្ឋាន IP របស់ឧបករណ៍ក្នុង Lab (IP Addressing Table)
 
