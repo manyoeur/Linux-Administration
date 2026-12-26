@@ -35,21 +35,8 @@ BIND9 (Berkeley Internet Name Domain) គឺជាកម្មវិធី DNS S
 
 រចនាសម្ព័ន្ធបណ្តាញ (Network Topology) នៃលំហាត់ BIND9 DNS Server ប្រើប្រាស់ Subnet `192.168.100.0/24` សម្រាប់ Domain `lab.local`។ ម៉ាស៊ីន Client (`192.168.100.50`) បញ្ជូនសំណើ DNS Query ទៅកាន់ `ns1.lab.local` (`192.168.100.20`) តាម UDP/TCP Port 53។
 
-```mermaid
-flowchart TB
-    subgraph LAN["Internal LAN Zone: lab.local (192.168.100.0/24)"]
-        DNS["Ubuntu BIND9 DNS Server<br/>ns1.lab.local (named.service)<br/>ens33: 192.168.100.20/24 | TCP/UDP 53"]
-        GW["Gateway / Upstream DNS<br/>gw.lab.local: 192.168.100.1/24<br/>Forwarders: 8.8.8.8, 1.1.1.1"]
-        SW["Virtual LAN Switch<br/>LAN Segment: DNS-LAB-NET"]
-        CLI["Client PC (Ubuntu / Windows)<br/>client01.lab.local: 192.168.100.50/24<br/>DNS: 192.168.100.20 (dig / nslookup)"]
-        SRV["Internal Target Records<br/>www.lab.local (.30) | portal -> www<br/>mail.lab.local (.40) | MX 10"]
+<img width="975" height="556" alt="image" src="https://github.com/user-attachments/assets/8018a789-3594-4b75-b00b-61d4aff48ff3" />
 
-        DNS -- "ns1 (.20)" --- SW
-        GW -- "Gateway (.1)" --- SW
-        SW -- "DNS Query (Port 53)" --- CLI
-        SW -- "A / CNAME / MX / PTR" --- SRV
-    end
-```
 
 ### តារាងទី ១៖ តារាងអាសយដ្ឋាន IP របស់ឧបករណ៍ក្នុង Lab (IP Addressing Table)
 
