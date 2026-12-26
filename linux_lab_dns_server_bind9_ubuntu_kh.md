@@ -1,4 +1,4 @@
-[linux_lab_dns_server_bind9_ubuntu_kh.md](https://github.com/user-attachments/files/36869411/linux_lab_dns_server_bind9_ubuntu_kh.md)
+
 # ការតំឡើង និងកំណត់រចនាសម្ព័ន្ធ DNS Server (BIND9) នៅលើ Ubuntu OS
 
 > **Hands-On Lab:** Installing and Configuring Authoritative & Caching BIND9 DNS Server on Ubuntu Server 22.04 / 24.04 LTS
