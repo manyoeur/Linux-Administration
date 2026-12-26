@@ -1,4 +1,4 @@
-# លំហាត់អនុវត្ត៖ ការតំឡើង និងកំណត់រចនាសម្ព័ន្ធ Kea DHCP Server នៅលើ Ubuntu OS
+# ការតំឡើង និងកំណត់រចនាសម្ព័ន្ធ Kea DHCP Server នៅលើ Ubuntu OS
 
 > **Hands-On Lab:** Installing and Configuring ISC Kea DHCPv4 Server (JSON) on Ubuntu Server 22.04 / 24.04 LTS
 
